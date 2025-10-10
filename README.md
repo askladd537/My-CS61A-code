@@ -1,1 +1,1 @@
-# My-CS61A-code
+# CS61A self-study path
