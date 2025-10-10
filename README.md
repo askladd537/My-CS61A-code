@@ -1,3 +1,8 @@
 # CS61A self-study path
-  Function
-  Control
+
+### What I learned?
+
+Build a knowledge network by learning knowledge points one by one
+
+1.function.
+2.control.
